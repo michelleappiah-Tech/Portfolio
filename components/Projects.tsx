@@ -3,6 +3,16 @@ import { siteConfig } from "./siteConfig";
 
 const projects = [
   {
+    title: "ApexHR",
+    tag: "Full-Stack Multi-Tenant SaaS HRMS",
+    period: "04/2026 — 08/2026",
+    description:
+     "A multi-tenant HR management system designed to streamline employee management, leave requests, approvals, policies, and administrative workflows, with role-based access and secure authentication across organizations.",
+    stack: ["Next.js", "MariaDB", "Nest.js"],
+    link: siteConfig.links.apexhrProject,
+    linkLabel: "View demo",
+  },
+  {
     title: "Smart Home Automation System",
     tag: "Robotics & IoT",
     period: "06/2025 — 08/2025",
@@ -21,6 +31,16 @@ const projects = [
     stack: ["React", "Node.js", "MongoDB", "Recommendation Engine"],
     link: siteConfig.links.bookInventoryProject,
     linkLabel: "Visit live site",
+  },
+  {
+  title: "MembersOnly",
+  tag: "Full-Stack Authentication & Authorization",
+  period: "2026",
+  description:
+    "A full-stack clubhouse application built to practice user authentication and authorization, allowing members to create posts, access exclusive content, and manage permissions based on membership and admin status.",
+  stack: ["Node.js", "Express", "PostgreSQL", "Passport.js", "EJS"],
+  link: siteConfig.links.membersonlyProject,
+  linkLabel: "View demo",
   },
 ];
 
